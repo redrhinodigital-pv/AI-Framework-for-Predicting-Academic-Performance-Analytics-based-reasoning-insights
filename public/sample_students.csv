@@ -1,0 +1,11 @@
+Roll No,Name,Email,Department,Semester,Batch,Attendance,Internal Marks,Assignment Score,Previous GPA
+CS21B001,Rahul Sharma,rahul.sharma@university.edu,Computer Science,5,2021-2025,85,72,78,7.8
+CS21B002,Priya Patel,priya.patel@university.edu,Computer Science,5,2021-2025,92,88,90,8.5
+CS21B003,Amit Kumar,amit.kumar@university.edu,Computer Science,5,2021-2025,65,45,50,5.2
+IT21B001,Sneha Gupta,sneha.gupta@university.edu,Information Technology,5,2021-2025,78,68,72,7.2
+IT21B002,Vikram Singh,vikram.singh@university.edu,Information Technology,5,2021-2025,55,38,42,4.8
+EC21B001,Anita Reddy,anita.reddy@university.edu,Electronics,5,2021-2025,88,82,85,8.2
+EC21B002,Raj Malhotra,raj.malhotra@university.edu,Electronics,5,2021-2025,70,55,60,6.0
+ME21B001,Kavita Joshi,kavita.joshi@university.edu,Mechanical,5,2021-2025,95,92,95,9.0
+ME21B002,Suresh Nair,suresh.nair@university.edu,Mechanical,5,2021-2025,48,35,40,4.2
+CE21B001,Neha Verma,neha.verma@university.edu,Civil,5,2021-2025,82,76,80,7.6

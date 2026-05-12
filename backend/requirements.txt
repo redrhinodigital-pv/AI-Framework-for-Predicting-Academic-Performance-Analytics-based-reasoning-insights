@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+pymysql
+python-dotenv
+werkzeug
+pandas
+numpy
+scikit-learn
+cryptography
